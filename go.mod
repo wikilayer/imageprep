@@ -3,7 +3,7 @@ module github.com/wikilayer/imageprep
 go 1.27.1
 
 require (
-	github.com/bep/imagemeta v1.1.2
+	github.com/bep/imagemeta v1.2.1
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/image v0.48.0
 )
